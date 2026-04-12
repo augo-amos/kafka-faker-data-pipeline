@@ -34,7 +34,7 @@ kafka-faker-pipeline/
 └── README.md
 ```
 
-## 🏃‍♂️ Quick Start
+## Quick Start
 
 ### 1. Start Kafka with Docker
 
